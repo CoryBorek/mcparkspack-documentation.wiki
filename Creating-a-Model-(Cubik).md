@@ -26,5 +26,8 @@ After you have created your model in voxel form, you may convert it to Elements!
 ### Preview
 Once your model is in elements, and any final tweaks that you needed to make are done, you should select Preview. Now you can see how your model will look when it will be finished! Select one of your many tabs and set up it's view. *Just Make Sure to click `Export Settings!`*
 
+(Image Here)
+
+
 ### Done!
 Now you have created a Model! The only thing that's left is to export it! Select `File` and Click `Export`, and select JSON. From here, you can save it to a working directory.
