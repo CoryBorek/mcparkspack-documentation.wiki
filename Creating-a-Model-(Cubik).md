@@ -22,11 +22,12 @@ After you have converted to Voxels, you can start adding detail to your model. Y
 ### Elements
 After you have created your model in voxel form, you may convert it to Elements! Select the Three bars under Voxels, and highlight Convert to Elements! From here, you can click `1+ Elements per color (Palette)` From here, you can make some minor adjustments if necessary.
 
+![https://github.com/CoryBorek/mcparkspack-documentation/blob/master/Screenshot_5.png?raw=true](https://github.com/CoryBorek/mcparkspack-documentation/blob/master/Screenshot_5.png?raw=true)
 
 ### Preview
 Once your model is in elements, and any final tweaks that you needed to make are done, you should select Preview. Now you can see how your model will look when it will be finished! Select one of your many tabs and set up it's view. *Just Make Sure to click `Export Settings!`*
 
-![https://github.com/CoryBorek/mcparkspack-documentation/blob/master/Screenshot_4.png?raw=true](https://github.com/CoryBorek/mcparkspack-documentation/blob/master/Screenshot_4.png?raw=true)
+
 
 
 ### Done!
