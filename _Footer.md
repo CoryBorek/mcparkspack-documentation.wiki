@@ -1,0 +1,1 @@
+## This was made for the [MCParks Resource Pack](https://github.com/RyanHecht/MCParks-ResourcePack).
