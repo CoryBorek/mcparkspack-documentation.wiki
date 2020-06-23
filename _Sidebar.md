@@ -9,4 +9,5 @@
 ## Git Tutorials
 
 ## Misc. Tutorials
+- [Getting the Minecraft assets for-version 1.12.2 (Windows)](https://github.com/CoryBorek/mcparkspack-documentation/wiki/Getting-the-Minecraft-assets-for-version-1.12.2-(Windows))
 
