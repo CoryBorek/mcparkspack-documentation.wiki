@@ -8,6 +8,8 @@
 
 ## Git Tutorials
 
+- [How to Fork a Repository](https://help.github.com/en/github/getting-started-with-github/fork-a-repo)
+- [How to Submit a Pull Request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
 ## Misc. Tutorials
 - [Getting the Minecraft assets for-version 1.12.2 (Windows)](https://github.com/CoryBorek/mcparkspack-documentation/wiki/Getting-the-Minecraft-assets-for-version-1.12.2-(Windows))
 
